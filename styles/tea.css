@@ -1,3 +1,11 @@
-nav{
-    
+nav > ul li{
+    display: inline;margin-right: 15px ;
 }
+nav li > a{
+    text-decoration: navajowhite;
+}    
+
+footer{
+    margin-top: 30px;
+    text-align: center;
+}   
